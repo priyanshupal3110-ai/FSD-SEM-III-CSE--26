@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fsd-student-directory
+    runtime: docker
+    plan: free
+    healthCheckPath: /students
+    envVars:
+      - key: MONGODB_URI
+        sync: false
